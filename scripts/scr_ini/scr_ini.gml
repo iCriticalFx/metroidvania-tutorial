@@ -1,0 +1,7 @@
+#macro GRAVIDADE .3
+
+#macro DIFFICULTY_EASY 0.5
+#macro DIFFICULTY_NORMAL 1
+#macro DIFFICULTY_HARD 2
+
+

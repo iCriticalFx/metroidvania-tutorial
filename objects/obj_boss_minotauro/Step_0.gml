@@ -1,0 +1,1 @@
+controle_boss_minotauro();

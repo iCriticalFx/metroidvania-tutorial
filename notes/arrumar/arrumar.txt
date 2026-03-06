@@ -1,0 +1,13 @@
+
+
+// BOSS
+    (FEITO) Ter o sprite de bater o pé no chao antes de ir atrás do player
+    (FEITO) De costa o boss tem uma visao menor, quando ele percebe independente dos dois lados,
+fica maior, mais atento
+    (FEITO) Arrumar a collision_line do boss ele só vai ir atrás do player se tiver dentro da linha.
+
+    (FEITO) O boss ficar patrulhando antes de iniciar
+    (FEITO) Fazer uma variavel de controle pra quando entrar no patrulhar nao mudar pro idle até acabar o tempo
+
+// PLAYER
+    Escorregar no PAREDE corrigido
